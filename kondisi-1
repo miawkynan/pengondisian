@@ -1,4 +1,4 @@
-public class pengondisian_1 {
+public class kondisi-1 {
     public static void main(String[] args) {
         int usia = 200;
         double totalBelanja = 180000;
